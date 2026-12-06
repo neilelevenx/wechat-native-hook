@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "wechat_version": "4.2.1.11",
+  "proxy_module": "mmmojo_64.dll",
+  "recorded_at": "2026-12-05",
+  "description": "新版真实HTTP响应的公开脱敏副本；保留完整字段/数组结构与类型，身份、消息正文、凭据、媒体链接及游标已替换。不是原字节归档，不代表当前账号数据。",
+  "sample_count": 20,
+  "files": [
+    {
+      "method": "POST",
+      "path": "/Decode_Pic",
+      "file": "responses/Decode_Pic.json",
+      "http_status": 200,
+      "request_example": {
+        "src_path": "C:\\Users\\USER\\xwechat_files\\wxid_sample_account_0000\\msg\\attach\\9e20f478899dc29eb19741386f9343c8\\2026-12\\Img\\3323b68a9616e600a54d2da3ccab7717.dat",
+        "dst_path": "E:\\code\\python\\wxbridge\\versions\\4.2.1.11\\decode-08-final.png"
+      },
+      "bytes": 61,
+      "sha256": "56ec8fdf4e8d03e9e0b52a70f470f3fe5cc4d33aa286fbed3869c92d2817015d",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/ForwardXMLMsg",
+      "file": "responses/ForwardXMLMsg.json",
+      "http_status": 501,
+      "request_example": {
+        "to_wxid": "filehelper",
+        "content": "<msg><img /></msg>"
+      },
+      "bytes": 127,
+      "sha256": "e8cb74fdc18d38ff9b9799066b827cf10b0ef744f05b27016cb1435d50235103",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/GetSelfProfile",
+      "file": "responses/GetSelfProfile.json",
+      "http_status": 200,
+      "request_example": {},
+      "bytes": 288,
+      "sha256": "1bbe5f3b9854c07278bd93fab18f7a7d471960731c427a10631f5798cd38663c",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/SendImgMsg",
+      "file": "responses/SendImgMsg.json",
+      "http_status": 200,
+      "request_example": {
+        "wxidorgid": "filehelper",
+        "path": "E:\\code\\python\\wxbridge\\versions\\4.2.1.11\\send-image-fixture.png"
+      },
+      "bytes": 38,
+      "sha256": "2ffe8b432a997529eebe6b2e8163c60d2fde754321ab1b49394e4e821af033c5",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/SendTextMsg",
+      "file": "responses/SendTextMsg.json",
+      "http_status": 200,
+      "request_example": {
+        "wxidorgid": "filehelper",
+        "msg": "WXHOOK-4.2.1.11-FINAL 中文文本与图片验收"
+      },
+      "bytes": 38,
+      "sha256": "2ffe8b432a997529eebe6b2e8163c60d2fde754321ab1b49394e4e821af033c5",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/account",
+      "file": "responses/account.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 288,
+      "sha256": "1bbe5f3b9854c07278bd93fab18f7a7d471960731c427a10631f5798cd38663c",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/channels/accounts/profile",
+      "file": "responses/channels-accounts-profile.json",
+      "http_status": 200,
+      "request_example": {
+        "username": "v2_060000231003b20faec8c7e28d1ac4ddc700e936b0773bc74bdf018f87d2b84c5783d07cbaa0@finder"
+      },
+      "bytes": 231167,
+      "sha256": "0b051a28cab6aaf4dcb5d2ee0232ccdde9ce669850470312816b4cb6845e4dc8",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/channels/accounts/showcase-entry",
+      "file": "responses/channels-accounts-showcase-entry.json",
+      "http_status": 200,
+      "request_example": {
+        "username": "v2_060000231003b20faec8c7e28d1ac4ddc700e936b0773bc74bdf018f87d2b84c5783d07cbaa0@finder"
+      },
+      "bytes": 231168,
+      "sha256": "5fe488a1f1a82d817d12daab1fa064e131d3ca820fb15b9e489ae96bc96c2e83",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/channels/search",
+      "file": "responses/channels-search.json",
+      "http_status": 200,
+      "request_example": {
+        "keyword": "辅食妈妈手册",
+        "type": "account"
+      },
+      "bytes": 5954,
+      "sha256": "2fc9c37a81b70056a42fc09f3bbf89488101ae1bf331f4cdef308636096e5e96",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/channels/videos/products",
+      "file": "responses/channels-videos-products.json",
+      "http_status": 200,
+      "request_example": {
+        "object_id": "15028306676056006178"
+      },
+      "bytes": 8887,
+      "sha256": "a48f5cd6a208c4563249a93ff166d470f7b06ffe62d5d9dc74070b0ebed049b0",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/contacts",
+      "file": "responses/contacts.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 1022973,
+      "sha256": "d85d37f7b4b49227d685a061a1a4495aef22e3154b18827b531402343e62ab88",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/events",
+      "file": "responses/events.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 2141880,
+      "sha256": "61b64ccfa1b65cb7087b9f2ba2b3addaa3f6997f98a87516778c5eec32584e8c",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/groups/10000000000@chatroom/members",
+      "file": "responses/group-members.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 4918,
+      "sha256": "9cc5f20bdc9f348b5c2b0a3cd4ff62c423c94c48d31ca198b1a95846032e9e2f",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/groups",
+      "file": "responses/groups.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 4198,
+      "sha256": "e6c65f18783f43f996579c24667fd4373c02427c4fb138461b184cf6f10a0f8c",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "file": "responses/health.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 1181,
+      "sha256": "c27e32724d00e63325ec37244e7270bc332b7245db3198194cfb3b941a940836",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/messages/recent?conversation=filehelper&limit=5&refresh=1",
+      "file": "responses/messages-recent.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 2059,
+      "sha256": "faadb029cdff633db23a2ff27d3f8fb6b0fcb05ba58baa3145a389aef3e185ef",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/native/channel-selftest",
+      "file": "responses/native-channel-selftest.json",
+      "http_status": 200,
+      "request_example": {},
+      "bytes": 242,
+      "sha256": "14f8df75b00b114debb7865d340c6465370a249e6819ff95cc7d895f8911456a",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/native/db-status",
+      "file": "responses/native-db-status.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 990,
+      "sha256": "d5182be883ad25c974f7869a88d2bfe470307cd573619a470388ac0a8b5fdb71",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "POST",
+      "path": "/official-accounts/articles",
+      "file": "responses/official-accounts-articles.json",
+      "http_status": 200,
+      "request_example": {
+        "username": "gh_db42dd77a814"
+      },
+      "bytes": 116578,
+      "sha256": "126fb357c274ac914e8bdafbcfe188e2b1b37f4317a0972ab1130f31fe4047f9",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    },
+    {
+      "method": "GET",
+      "path": "/official-accounts",
+      "file": "responses/official-accounts.json",
+      "http_status": 200,
+      "request_example": null,
+      "bytes": 3170,
+      "sha256": "3e73da76d8cb5a6431b673d3bb76a96ab72a992767ad025dfcba7a01fbe1a098",
+      "source": "actual-native-dll-http-capture",
+      "wechat_version": "4.2.1.11",
+      "redacted": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "account_generation": 1,
+  "behavior": {
+    "cancelled": 0,
+    "completed": 0,
+    "cooldown_ms": 30000,
+    "enabled": false,
+    "failed": 0,
+    "max_delay_ms": 2000,
+    "min_delay_ms": 500,
+    "pending": 0,
+    "probability": 0.3333333333333333,
+    "read_only": true,
+    "scheduled": 0
+  },
+  "process_id": 21104,
+  "results": [
+    {
+      "client_ui_activated": false,
+      "expires_at": null,
+      "last_verified_at": "2026-12-05T18:24:55Z",
+      "missing_parameters": [],
+      "name": "following",
+      "ready": true,
+      "reason": null,
+      "source": "native_factory",
+      "state": "ready",
+      "verified_by": "business_read"
+    },
+    {
+      "client_ui_activated": false,
+      "expires_at": null,
+      "last_verified_at": "2026-12-05T18:24:57Z",
+      "missing_parameters": [],
+      "name": "live_feed",
+      "ready": true,
+      "reason": null,
+      "source": "native_factory",
+      "state": "ready",
+      "verified_by": "business_read"
+    }
+  ],
+  "status": "ready"
+}

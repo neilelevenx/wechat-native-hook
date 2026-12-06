@@ -1,0 +1,5 @@
+{
+  "detail": "XML forwarding is not adapted to Weixin 4.2.1.11",
+  "error": "native_xml_forward_not_available",
+  "ret": -1
+}

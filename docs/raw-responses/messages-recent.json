@@ -1,0 +1,69 @@
+{
+  "account_directory": "C:\\Users\\USER\\xwechat_files\\wxid_sample_account_0000",
+  "account_generation": 1,
+  "after_local_id": 0,
+  "conversation": "filehelper",
+  "data": [
+    {
+      "WCDB_CT_message_content": "[redacted]",
+      "compress_content_hex": "",
+      "create_time": "1796452251",
+      "local_id": "34",
+      "local_type": "3",
+      "message_content_hex": "[redacted]",
+      "sender": "wxid_sample_account",
+      "server_id": "9000018807776457237",
+      "status": "2"
+    },
+    {
+      "WCDB_CT_message_content": "[redacted]",
+      "compress_content_hex": "",
+      "create_time": "1796452251",
+      "local_id": "33",
+      "local_type": "1",
+      "message_content_hex": "[redacted]",
+      "sender": "wxid_sample_account",
+      "server_id": "9000080698745406868",
+      "status": "2"
+    },
+    {
+      "WCDB_CT_message_content": "[redacted]",
+      "compress_content_hex": "",
+      "create_time": "1796451073",
+      "local_id": "32",
+      "local_type": "3",
+      "message_content_hex": "[redacted]",
+      "sender": "wxid_sample_account",
+      "server_id": "9000214189339080948",
+      "status": "2"
+    },
+    {
+      "WCDB_CT_message_content": "[redacted]",
+      "compress_content_hex": "",
+      "create_time": "1796450987",
+      "local_id": "31",
+      "local_type": "1",
+      "message_content_hex": "[redacted]",
+      "sender": "wxid_sample_account",
+      "server_id": "9000218440414169332",
+      "status": "2"
+    },
+    {
+      "WCDB_CT_message_content": "[redacted]",
+      "compress_content_hex": "",
+      "create_time": "1796399571",
+      "local_id": "30",
+      "local_type": "3",
+      "message_content_hex": "[redacted]",
+      "sender": "wxid_sample_account",
+      "server_id": "9000212820230850057",
+      "status": "2"
+    }
+  ],
+  "db_path": "C:\\Users\\USER\\xwechat_files\\wxid_sample_account_0000\\db_storage\\message\\message_0.db",
+  "limit": 5,
+  "next_local_id": 34,
+  "observed_at": 1796452296.4397829,
+  "remote_freshness_verified": false,
+  "source": "native-sqlite-current-account"
+}

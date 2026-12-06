@@ -1,0 +1,134 @@
+{
+  "data": {
+    "category": [
+      {
+        "type": 14,
+        "word": "全部"
+      },
+      {
+        "type": 7,
+        "word": "视频"
+      },
+      {
+        "selected": 1,
+        "type": 33554434,
+        "word": "账号"
+      },
+      {
+        "type": 9,
+        "word": "直播"
+      }
+    ],
+    "continueFlag": 0,
+    "conversationID": "14406288248879047794",
+    "cookies": "[redacted]",
+    "data": [
+      {
+        "boxID": "0x800000000000-0-",
+        "boxPos": 1,
+        "boxPosMerge": 1,
+        "count": 1,
+        "items": [
+          {
+            "desc": "素材来源于网络\n侵权请联系删除",
+            "docID": "finderacctv0ooC1/gVkZMiGCqTb+TBVn+G1vGoi4WisYx4S+RzAYbs=",
+            "jumpInfo": {
+              "commentScene": 6,
+              "jumpType": 7,
+              "reportExtraInfo": "{}",
+              "userName": "v2_060000231003b20faec8c7e28d1ac4ddc700e936b0773bc74bdf018f87d2b84c5783d07cbaa0@finder"
+            },
+            "needAsyncGetFinderAcctAbs": 1,
+            "needAsyncUpdateLiveNotice": 1,
+            "noticeParam": {
+              "encryptFinderuin": "finderacctv0ooC1/gVkZMiGCqTb+TBVn+G1vGoi4WisYx4S+RzAYbs=",
+              "finderUsername": "v2_060000231003b20faec8c7e28d1ac4ddc700e936b0773bc74bdf018f87d2b84c5783d07cbaa0@finder",
+              "themeType": 2
+            },
+            "reportId": "finderacctv0ooC1/gVkZMiGCqTb+TBVnzG1krR4DHXoq6Y815vVvUUUD8QfphC6b95miTyJRXVx",
+            "report_extinfo_str": "",
+            "tags": [
+              {
+                "noBg": true,
+                "title": "已关注",
+                "type": 1
+              }
+            ],
+            "thumbUrl": "https://wx.qlogo.cn/REDACTED",
+            "title": "<em class=\"highlight\">辅食妈妈手册</em>"
+          }
+        ],
+        "real_type": 33554434,
+        "resultType": 0,
+        "subType": 0,
+        "totalCount": 2,
+        "type": 62,
+        "useNativeRender": false
+      }
+    ],
+    "direction": 2,
+    "enableQuestionClosely": false,
+    "experiment": [
+      {
+        "key": "[redacted]",
+        "value": "1"
+      },
+      {
+        "key": "[redacted]",
+        "value": "1"
+      },
+      {
+        "key": "[redacted]",
+        "value": "2"
+      },
+      {
+        "key": "[redacted]",
+        "value": "0"
+      },
+      {
+        "key": "[redacted]",
+        "value": "-2"
+      },
+      {
+        "key": "[redacted]",
+        "value": "2"
+      },
+      {
+        "key": "[redacted]",
+        "value": "-1"
+      },
+      {
+        "key": "[redacted]",
+        "value": "0"
+      }
+    ],
+    "isAutoPlayVideo": 1,
+    "isBoxCardStyle": 1,
+    "isDivide": 0,
+    "isHomePage": 0,
+    "lang": "zh_CN",
+    "nomoreText": "没有更多的搜索结果",
+    "offset": 20,
+    "pageNumber": 1,
+    "query": "辅食妈妈手册",
+    "resultType": 0,
+    "ret": 0,
+    "searchID": "14406288248879047794",
+    "timeStamp": 1796452250,
+    "useNativeRender": false
+  },
+  "delivery_confirmed": false,
+  "response": {
+    "base_resp": {
+      "error_msg": "type:0, code:0, msg:",
+      "ret": 0
+    },
+    "err_msg": "H5ExtTransfer:ok",
+    "jsapi_resp": {
+      "error_msg": "",
+      "resp_json": "{\"BaseResponse\":{\"ErrMsg\":{\"String\":\"\"},\"Ret\":0},\"Json\":\"{\\\"category\\\":[{\\\"type\\\":14,\\\"word\\\":\\\"全部\\\"},{\\\"type\\\":7,\\\"word\\\":\\\"视频\\\"},{\\\"selected\\\":1,\\\"type\\\":33554434,\\\"word\\\":\\\"账号\\\"},{\\\"type\\\":9,\\\"word\\\":\\\"直播\\\"}],\\\"continueFlag\\\":0,\\\"conversationID\\\":\\\"14406288248879047794\\\",\\\"cookies\\\":\\\"[redacted]\\\",\\\"data\\\":[{\\\"boxID\\\":\\\"0x800000000000-0-\\\",\\\"boxPos\\\":1,\\\"boxPosMerge\\\":1,\\\"count\\\":1,\\\"items\\\":[{\\\"desc\\\":\\\"素材来源于网络\\\\n侵权请联系删除\\\",\\\"docID\\\":\\\"finderacctv0ooC1/gVkZMiGCqTb+TBVn+G1vGoi4WisYx4S+RzAYbs=\\\",\\\"jumpInfo\\\":{\\\"commentScene\\\":6,\\\"jumpType\\\":7,\\\"reportExtraInfo\\\":\\\"{}\\\",\\\"userName\\\":\\\"v2_060000231003b20faec8c7e28d1ac4ddc700e936b0773bc74bdf018f87d2b84c5783d07cbaa0@finder\\\"},\\\"needAsyncGetFinderAcctAbs\\\":1,\\\"needAsyncUpdateLiveNotice\\\":1,\\\"noticeParam\\\":{\\\"encryptFinderuin\\\":\\\"finderacctv0ooC1/gVkZMiGCqTb+TBVn+G1vGoi4WisYx4S+RzAYbs=\\\",\\\"finderUsername\\\":\\\"v2_060000231003b20faec8c7e28d1ac4ddc700e936b0773bc74bdf018f87d2b84c5783d07cbaa0@finder\\\",\\\"themeType\\\":2},\\\"reportId\\\":\\\"finderacctv0ooC1/gVkZMiGCqTb+TBVnzG1krR4DHXoq6Y815vVvUUUD8QfphC6b95miTyJRXVx\\\",\\\"report_extinfo_str\\\":\\\"\\\",\\\"tags\\\":[{\\\"noBg\\\":true,\\\"title\\\":\\\"已关注\\\",\\\"type\\\":1}],\\\"thumbUrl\\\":\\\"https://wx.qlogo.cn/REDACTED\\\",\\\"title\\\":\\\"<em class=\\\\\\\"highlight\\\\\\\">辅食妈妈手册</em>\\\"}],\\\"real_type\\\":33554434,\\\"resultType\\\":0,\\\"subType\\\":0,\\\"totalCount\\\":2,\\\"type\\\":62,\\\"useNativeRender\\\":false}],\\\"direction\\\":2,\\\"enableQuestionClosely\\\":false,\\\"experiment\\\":[{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"1\\\"},{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"1\\\"},{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"2\\\"},{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"0\\\"},{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"-2\\\"},{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"2\\\"},{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"-1\\\"},{\\\"key\\\":\\\"[redacted]\\\",\\\"value\\\":\\\"0\\\"}],\\\"isAutoPlayVideo\\\":1,\\\"isBoxCardStyle\\\":1,\\\"isDivide\\\":0,\\\"isHomePage\\\":0,\\\"lang\\\":\\\"zh_CN\\\",\\\"nomoreText\\\":\\\"没有更多的搜索结果\\\",\\\"offset\\\":20,\\\"pageNumber\\\":1,\\\"query\\\":\\\"辅食妈妈手册\\\",\\\"resultType\\\":0,\\\"ret\\\":0,\\\"searchID\\\":\\\"14406288248879047794\\\",\\\"timeStamp\\\":1796452250,\\\"useNativeRender\\\":false}\",\"Offset\":20,\"UpdateCode\":0,\"useNativeRender\":false}",
+      "ret": 0
+    }
+  },
+  "transport": "native-h5-dll"
+}

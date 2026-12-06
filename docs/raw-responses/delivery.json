@@ -1,0 +1,18 @@
+{
+  "wechat_version": "4.2.1.11",
+  "source": "actual-native-dll-incoming-group-message",
+  "event_id": "wxid_sample_account:10000000011@chatroom:9000044395453701330:0:1796448394",
+  "real_group_events_verified": 2,
+  "attempt_http_statuses": [
+    500,
+    204
+  ],
+  "retry_interval_ms": [
+    259,
+    263
+  ],
+  "same_event_id_retried": true,
+  "utf8_preserved": true,
+  "real_private_verified": false,
+  "notification_synthetic_verified": true
+}

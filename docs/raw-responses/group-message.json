@@ -1,0 +1,18 @@
+{
+  "account_wxid": "wxid_sample_account",
+  "content": "“4.2.1.11 回调测试",
+  "conversation": "10000000011@chatroom",
+  "created_at": 1796448394,
+  "event": "message.received",
+  "event_id": "wxid_sample_account:10000000011@chatroom:9000044395453701330:0:1796448394",
+  "is_group": true,
+  "local_id": 0,
+  "message_type": 1,
+  "native_id": "9000044395453701330",
+  "native_id_semantics": "raw_field_0x148",
+  "raw_content": "wxid_contact_0268:\n“4.2.1.11 回调测试",
+  "receiver": "wxid_sample_account",
+  "schema": 1,
+  "sender": "wxid_contact_0268",
+  "source": "native-message-db-batch"
+}

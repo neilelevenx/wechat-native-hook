@@ -1,0 +1,52 @@
+{
+  "backend": "native-dll",
+  "business_access": true,
+  "callback": {
+    "batches": 0,
+    "captured": 0,
+    "delivered": 0,
+    "dropped": 0,
+    "enabled": true,
+    "errors": 0,
+    "failed": 0,
+    "history_replay": false,
+    "hook_ready": true,
+    "max_attempts": 3,
+    "queue_capacity": 512,
+    "queued": 0,
+    "state": "ready",
+    "suppressed": 0
+  },
+  "complete_business_migration": false,
+  "contexts": [
+    "comments",
+    "official_article",
+    "official_feed",
+    "profile",
+    "search",
+    "video_products"
+  ],
+  "error": "",
+  "frida_required": false,
+  "license": {
+    "authorized": true,
+    "current_time_unix": 1796452244,
+    "expires_at_unix": 1827917997,
+    "license_id": "0123456789abcdef0123456789abcdef",
+    "licensed_wxid": "wxid_sample_account",
+    "not_before_unix": 1796381997,
+    "remaining_days": 364.1869560185185,
+    "remaining_days_ceil": 365,
+    "remaining_seconds": 31465753,
+    "signature_algorithm": "ECDSA-P256-SHA256",
+    "status": "active"
+  },
+  "listen": {
+    "host": "0.0.0.0",
+    "port": 30001
+  },
+  "pending_callbacks": 0,
+  "pid": 30664,
+  "proxy_module": "mmmojo_64.dll",
+  "wechat_version": "4.2.1.11"
+}

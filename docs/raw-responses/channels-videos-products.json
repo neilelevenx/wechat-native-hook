@@ -1,0 +1,186 @@
+{
+  "data": {
+    "baseResponse": {
+      "ErrMsg": {
+        "String": ""
+      },
+      "Ret": 0
+    },
+    "contact_async_info_map": [],
+    "newlife_support_businesstype": [
+      1,
+      2,
+      34,
+      98
+    ],
+    "object_async_info_map": [
+      {
+        "ad_item_info": [],
+        "ad_lead_info": [],
+        "comm_jumpinfo": [],
+        "desc_carousel_info": {
+          "jump_info": []
+        },
+        "feed_jump_info": [
+          {
+            "business_category": 1,
+            "business_sub_type": 0,
+            "business_type": 1,
+            "custom_config": {},
+            "delay_preload_time": 10,
+            "dislike": 0,
+            "expired_ts": 0,
+            "ext_buff": "",
+            "ext_info": "{\"product_id\":14000866875370,\"shop_nickname\":\"拉慕儿\"}",
+            "group_key": "",
+            "group_style_type": 0,
+            "icon_url": "https://res.wx.qq.com/REDACTED",
+            "jump_id": "15028306676056006178_business_type_1_",
+            "jump_page_id": "",
+            "jumpinfo_type": 1,
+            "mini_app_info": {
+              "app_id": "wxca8d4b8e8feedc2a",
+              "app_username": "",
+              "fetch_info_id": "14000866875370",
+              "forbid_auto_full_screen_when_tap": true,
+              "hide_default_bar": true,
+              "hide_drag_bar": true,
+              "out_product_id": 10001417637895,
+              "path": "main/pages/productDetail/productDetail.html?productId=10001417637895&realappid=wx0ddd5fe45fd1e5fd&promoter_key=0_HPDbzNMpmkGYO21xIK92Eix9KeiQtmkhuGZ1gZdLfMRImsqDLq0FsdDTkGzbTj0BQy6HRW1RMg&cpsProductId=14000866875370&businessId=1&requestId=4812723065635454997&subScene=1184&subSceneNote=4010001&showMode=halfPage",
+              "product_path_cookie": "[redacted]",
+              "request_id": "4812723065635454997",
+              "scene": 1184
+            },
+            "need_preload": true,
+            "recommend_reason": "商品",
+            "red_packet_type": 0,
+            "schema_infos": [],
+            "source": 0,
+            "style": [
+              {
+                "appear_time": 5,
+                "finish_appeared": 1,
+                "normal_buttle": {
+                  "icon_url": "https://res.wx.qq.com/REDACTED",
+                  "recommend_reason": "商品",
+                  "wording": "拉慕儿轻壳防风外套"
+                },
+                "screen": 1,
+                "show_position": 1,
+                "show_style": 0
+              },
+              {
+                "link": {
+                  "icon_url": "https://res.wx.qq.com/REDACTED",
+                  "recommend_reason": "商品",
+                  "wording": "拉慕儿轻壳防风外套"
+                },
+                "screen": 1,
+                "show_position": 6,
+                "show_style": 2
+              }
+            ],
+            "support_device_list": [],
+            "ui_fingerprint": "",
+            "visible_options": 0,
+            "wording": "拉慕儿轻壳防风外套"
+          }
+        ],
+        "hotspot_jumpinfo": [],
+        "jump_info": [],
+        "object_id": "15028306676056006178",
+        "pre_joinlive_info": {
+          "tips": {
+            "law_tips": "欢迎来到直播间。直播间内禁止未成年人打赏礼物或进行直播/连麦，禁止主播诱导观众私下交易，直播及连麦时禁止出现违法违规、色情低俗、诱导欺诈、抽烟酗酒等内容。请谨慎判断，理性消费，避免财产及人身损失，发现违规行为请及时投诉。"
+          }
+        },
+        "thank_accessory_info": {
+          "accessory_priority": [
+            2
+          ]
+        }
+      }
+    ]
+  },
+  "delivery_confirmed": false,
+  "object_id": "15028306676056006178",
+  "products": [
+    {
+      "business_category": 1,
+      "business_sub_type": 0,
+      "business_type": 1,
+      "custom_config": {},
+      "delay_preload_time": 10,
+      "dislike": 0,
+      "expired_ts": 0,
+      "ext_buff": "",
+      "ext_info": "{\"product_id\":14000866875370,\"shop_nickname\":\"拉慕儿\"}",
+      "group_key": "",
+      "group_style_type": 0,
+      "icon_url": "https://res.wx.qq.com/REDACTED",
+      "jump_id": "15028306676056006178_business_type_1_",
+      "jump_page_id": "",
+      "jumpinfo_type": 1,
+      "mini_app_info": {
+        "app_id": "wxca8d4b8e8feedc2a",
+        "app_username": "",
+        "fetch_info_id": "14000866875370",
+        "forbid_auto_full_screen_when_tap": true,
+        "hide_default_bar": true,
+        "hide_drag_bar": true,
+        "out_product_id": 10001417637895,
+        "path": "main/pages/productDetail/productDetail.html?productId=10001417637895&realappid=wx0ddd5fe45fd1e5fd&promoter_key=0_HPDbzNMpmkGYO21xIK92Eix9KeiQtmkhuGZ1gZdLfMRImsqDLq0FsdDTkGzbTj0BQy6HRW1RMg&cpsProductId=14000866875370&businessId=1&requestId=4812723065635454997&subScene=1184&subSceneNote=4010001&showMode=halfPage",
+        "product_path_cookie": "[redacted]",
+        "request_id": "4812723065635454997",
+        "scene": 1184
+      },
+      "need_preload": true,
+      "recommend_reason": "商品",
+      "red_packet_type": 0,
+      "schema_infos": [],
+      "source": 0,
+      "style": [
+        {
+          "appear_time": 5,
+          "finish_appeared": 1,
+          "normal_buttle": {
+            "icon_url": "https://res.wx.qq.com/REDACTED",
+            "recommend_reason": "商品",
+            "wording": "拉慕儿轻壳防风外套"
+          },
+          "screen": 1,
+          "show_position": 1,
+          "show_style": 0
+        },
+        {
+          "link": {
+            "icon_url": "https://res.wx.qq.com/REDACTED",
+            "recommend_reason": "商品",
+            "wording": "拉慕儿轻壳防风外套"
+          },
+          "screen": 1,
+          "show_position": 6,
+          "show_style": 2
+        }
+      ],
+      "support_device_list": [],
+      "ui_fingerprint": "",
+      "visible_options": 0,
+      "wording": "拉慕儿轻壳防风外套"
+    }
+  ],
+  "response": {
+    "base_resp": {
+      "error_msg": "type:0, code:0, msg:",
+      "ret": 0
+    },
+    "err_msg": "H5ExtTransfer:ok",
+    "jsapi_resp": {
+      "error_msg": "",
+      "resp_json": "{\"baseResponse\":{\"ErrMsg\":{\"String\":\"\"},\"Ret\":0},\"contact_async_info_map\":[],\"newlife_support_businesstype\":[1,2,34,98],\"object_async_info_map\":[{\"ad_item_info\":[],\"ad_lead_info\":[],\"comm_jumpinfo\":[],\"desc_carousel_info\":{\"jump_info\":[]},\"feed_jump_info\":[{\"business_category\":1,\"business_sub_type\":0,\"business_type\":1,\"custom_config\":{},\"delay_preload_time\":10,\"dislike\":0,\"expired_ts\":0,\"ext_buff\":\"\",\"ext_info\":\"{\\\"product_id\\\":14000866875370,\\\"shop_nickname\\\":\\\"拉慕儿\\\"}\",\"group_key\":\"\",\"group_style_type\":0,\"icon_url\":\"https://res.wx.qq.com/REDACTED\",\"jump_id\":\"15028306676056006178_business_type_1_\",\"jump_page_id\":\"\",\"jumpinfo_type\":1,\"mini_app_info\":{\"app_id\":\"wxca8d4b8e8feedc2a\",\"app_username\":\"\",\"fetch_info_id\":\"14000866875370\",\"forbid_auto_full_screen_when_tap\":true,\"hide_default_bar\":true,\"hide_drag_bar\":true,\"out_product_id\":10001417637895,\"path\":\"main/pages/productDetail/productDetail.html?productId=10001417637895&realappid=wx0ddd5fe45fd1e5fd&promoter_key=0_HPDbzNMpmkGYO21xIK92Eix9KeiQtmkhuGZ1gZdLfMRImsqDLq0FsdDTkGzbTj0BQy6HRW1RMg&cpsProductId=14000866875370&businessId=1&requestId=4812723065635454997&subScene=1184&subSceneNote=4010001&showMode=halfPage\",\"product_path_cookie\":\"[redacted]\",\"request_id\":\"4812723065635454997\",\"scene\":1184},\"need_preload\":true,\"recommend_reason\":\"商品\",\"red_packet_type\":0,\"schema_infos\":[],\"source\":0,\"style\":[{\"appear_time\":5,\"finish_appeared\":1,\"normal_buttle\":{\"icon_url\":\"https://res.wx.qq.com/REDACTED\",\"recommend_reason\":\"商品\",\"wording\":\"拉慕儿轻壳防风外套\"},\"screen\":1,\"show_position\":1,\"show_style\":0},{\"link\":{\"icon_url\":\"https://res.wx.qq.com/REDACTED\",\"recommend_reason\":\"商品\",\"wording\":\"拉慕儿轻壳防风外套\"},\"screen\":1,\"show_position\":6,\"show_style\":2}],\"support_device_list\":[],\"ui_fingerprint\":\"\",\"visible_options\":0,\"wording\":\"拉慕儿轻壳防风外套\"}],\"hotspot_jumpinfo\":[],\"jump_info\":[],\"object_id\":\"15028306676056006178\",\"pre_joinlive_info\":{\"tips\":{\"law_tips\":\"欢迎来到直播间。直播间内禁止未成年人打赏礼物或进行直播/连麦，禁止主播诱导观众私下交易，直播及连麦时禁止出现违法违规、色情低俗、诱导欺诈、抽烟酗酒等内容。请谨慎判断，理性消费，避免财产及人身损失，发现违规行为请及时投诉。\"}},\"thank_accessory_info\":{\"accessory_priority\":[2]}}]}",
+      "ret": 0
+    }
+  },
+  "scope": "video-attached-product-links; not full product SKU inventory",
+  "transport": "native-h5-dll"
+}

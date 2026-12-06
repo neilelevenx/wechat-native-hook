@@ -1,0 +1,646 @@
+{
+  "info": {
+    "name": "WxHook Native DLL Preview",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Weixin 4.2.1.11 原生DLL。业务接口需要Bearer token及有效账号授权；GET/HEAD /health、/docs与静态文档公开。内容接口自动初始化，可用/contexts/activate预热和配置相关异步只读行为。XML未适配501。"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://WINDOWS_IP:30001"
+    },
+    {
+      "key": "conversation",
+      "value": ""
+    },
+    {
+      "key": "chatroom_id",
+      "value": ""
+    },
+    {
+      "key": "finder_username",
+      "value": ""
+    },
+    {
+      "key": "object_id",
+      "value": ""
+    },
+    {
+      "key": "keyword",
+      "value": ""
+    },
+    {
+      "key": "official_username",
+      "value": ""
+    },
+    {
+      "key": "message",
+      "value": ""
+    },
+    {
+      "key": "image_path",
+      "value": ""
+    },
+    {
+      "key": "xml",
+      "value": ""
+    },
+    {
+      "key": "src_path",
+      "value": ""
+    },
+    {
+      "key": "dst_path",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "file_id",
+      "value": "REPLACE_WITH_DECODE_FILE_ID"
+    }
+  ],
+  "item": [
+    {
+      "name": "视频号",
+      "item": [
+        {
+          "name": "视频号搜索（自动初始化与原生游标分页）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/channels/search",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"keyword\": \"{{keyword}}\",\n  \"type\": \"video\",\n  \"page\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "作者主页",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/channels/accounts/profile",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"{{finder_username}}\",\n  \"last_buffer\": \"\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "已关注视频",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/channels/following/videos",
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "直播列表",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/channels/live",
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "视频号评论",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/channels/videos/comments",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"object_id\": \"VIDEO_ID\",\n  \"object_nonce_id\": \"NATIVE_NONCE\",\n  \"direction\": 2\n}"
+            }
+          }
+        },
+        {
+          "name": "短视频商品",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/channels/videos/products",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"object_id\": \"{{object_id}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "橱窗入口（非库存）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/channels/accounts/showcase-entry",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"{{finder_username}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "公众号",
+      "item": [
+        {
+          "name": "当前账号公众号列表及username",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/official-accounts?offset=0&limit=100"
+          }
+        },
+        {
+          "name": "公众号首屏（未做最终验收）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/official-accounts/articles",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"{{official_username}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "公众号正文",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/official-accounts/articles/detail",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"urls\": [\n    \"https://mp.weixin.qq.com/s/ARTICLE_PATH\"\n  ]\n}"
+            }
+          }
+        },
+        {
+          "name": "公众号评论",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/official-accounts/articles/comments",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"url\": \"https://mp.weixin.qq.com/s/ARTICLE_PATH\",\n  \"limit\": 10,\n  \"offset\": 0,\n  \"buffer\": \"\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "朋友圈",
+      "item": [
+        {
+          "name": "联系人朋友圈",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/moments",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"CONTACT_WXID\",\n  \"max_id\": \"0\"\n}"
+            }
+          }
+        },
+        {
+          "name": "朋友圈评论",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/moments/comments",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"CONTACT_WXID\",\n  \"object_id\": \"MOMENT_ID\",\n  \"limit\": 20\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "消息",
+      "item": [
+        {
+          "name": "最近消息",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/messages/recent?conversation={{conversation}}&limit=20&refresh=1"
+          }
+        },
+        {
+          "name": "文本发送（已实测，无request_id）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/SendTextMsg",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"wxidorgid\": \"{{conversation}}\",\n  \"msg\": \"{{message}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "图片发送（已实测，无request_id）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/SendImgMsg",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"wxidorgid\": \"{{conversation}}\",\n  \"path\": \"{{image_path}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "XML转发（未适配，501）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/ForwardXMLMsg",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"to_wxid\": \"{{conversation}}\",\n  \"content\": \"{{xml}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "图片解码（已实测V2图片）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/Decode_Pic",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"src_path\": \"{{src_path}}\",\n  \"dst_path\": \"{{dst_path}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "下载解码后的图片",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/media/files/{{file_id}}",
+            "description": "使用Decode_Pic返回的file_id；继承Bearer鉴权，下载真实图片二进制，支持HEAD和Range。重启、切号后需重新解码。"
+          }
+        }
+      ]
+    },
+    {
+      "name": "群",
+      "item": [
+        {
+          "name": "群",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/groups"
+          }
+        },
+        {
+          "name": "群成员",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/groups/{{chatroom_id}}/members"
+          }
+        }
+      ]
+    },
+    {
+      "name": "搜索好友",
+      "item": [
+        {
+          "name": "在线搜索",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/contacts/search",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"keyword\": \"EXACT_WECHAT_ALIAS\",\n  \"search_type\": \"wechat_id\"\n}"
+            }
+          }
+        },
+        {
+          "name": "发送好友申请",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/contacts/friend-requests",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"search_result_id\": \"SEARCH_RESULT_ID_FROM_SEARCH\",\n  \"message\": \"你好，我想添加你为好友。\",\n  \"remark\": \"\"\n}"
+            }
+          }
+        },
+        {
+          "name": "好友",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/contacts?kind=friends"
+          }
+        }
+      ]
+    },
+    {
+      "name": "账号与诊断",
+      "item": [
+        {
+          "name": "自动激活与异步只读配置",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/contexts/activate",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contexts\": [\n    {\n      \"name\": \"following\"\n    },\n    {\n      \"name\": \"live_feed\"\n    }\n  ],\n  \"wait_ms\": 20000,\n  \"behavior\": {\n    \"enabled\": true,\n    \"probability\": 0.3333333333333333\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "健康",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/health"
+          }
+        },
+        {
+          "name": "当前账号",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/account"
+          }
+        },
+        {
+          "name": "本人资料",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/GetSelfProfile",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "数据库状态",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/native/db-status"
+          }
+        },
+        {
+          "name": "原生JSON与回调自检",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8"
+              }
+            ],
+            "url": "{{base_url}}/native/channel-selftest",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "诊断事件",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/events"
+          }
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  }
+}

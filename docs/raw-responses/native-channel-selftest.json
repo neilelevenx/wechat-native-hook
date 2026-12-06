@@ -1,0 +1,18 @@
+{
+  "actual": {
+    "big": "18446744073709551615",
+    "z": [
+      null,
+      true,
+      false,
+      -42,
+      42,
+      1.25,
+      "中文",
+      {},
+      []
+    ]
+  },
+  "callback_destroyed": true,
+  "native_json_roundtrip": true
+}
