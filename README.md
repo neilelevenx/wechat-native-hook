@@ -4,6 +4,10 @@
 
 Windows 微信原生 HTTP API 与消息 Webhook。支持视频号、公众号、朋友圈、联系人和群消息接入，适配 **WeChat / Weixin 4.2.1.11 x64**。运行 DLL 无需 Frida、Python 或 Node。
 
+## 致谢与社区
+
+感谢 [LINUX DO](https://linux.do) 社区，WXBridge 在此首发与交流。
+
 [官网与七天试用](https://wx.increns.cn) · [接口文档](docs/API.md) · [安装教程](docs/USAGE.md) · [Telegram 交流群](https://t.me/WechatNativeHook)
 
 ## 接口总览
