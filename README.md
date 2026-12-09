@@ -8,6 +8,8 @@ Windows 微信原生 HTTP API 与消息 Webhook。支持视频号、公众号、
 
 感谢 [LINUX DO](https://linux.do) 社区，WXBridge 在此首发与交流。
 
+[QQ 交流群：扫码加入 wechat-hook](#qq-交流群)
+
 [官网与七天试用](https://wx.increns.cn) · [接口文档](docs/API.md) · [安装教程](docs/USAGE.md) · [Telegram 交流群](https://t.me/WechatNativeHook)
 
 ## 接口总览
@@ -162,5 +164,11 @@ print(response.json())
 正式授权、续期及退款联系 [Telegram 群管理员](https://t.me/WechatNativeHook)，建议先完成七天试用。
 
 <a href="https://t.me/WechatNativeHook"><img src="docs/assets/telegram-group-qr-square.png" width="200" alt="Telegram 交流群二维码"></a>
+
+### QQ 交流群
+
+使用 QQ 扫描下方二维码加入 **wechat-hook** 群聊，点击图片可查看原图。
+
+<a href="docs/assets/qq-group-qr.jpg"><img src="docs/assets/qq-group-qr.jpg" width="260" alt="wechat-hook QQ 群聊二维码"></a>
 
 本仓库发布产品文档与脱敏格式示例，源码、账号专属 DLL、授权数据库、凭据和私有消息记录不在发布范围内。
